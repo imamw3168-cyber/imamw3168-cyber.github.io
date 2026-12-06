@@ -4,658 +4,347 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-adsense-account" content="ca-pub-1491356071815605">
-<meta name="google-site-verification" content="fdKANMNT35xZP9vhTJyAtrIIX0SBdkdOJccqzvSs1rw">
-<title>Job Alert India | Latest Jobs in India</title>
-<meta name="description" content="Find the latest private and government jobs, Picker Packer, Warehouse, Telecaller and other jobs in India.">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#102b52">
+<title>Job Alert India | Latest Jobs</title>
+<meta name="description" content="Find the latest Government and Private jobs in India. Search jobs by location, company and category.">
 <link rel="canonical" href="https://imamw3168-cyber.github.io/">
-
 <style>
+:root{--blue:#123c8c;--blue2:#1764d1;--gold:#ffbd35;--bg:#f4f7fc;--text:#17243b}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fc;color:#17233b}
-header{background:#102b52;color:white;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:26px;font-weight:800}
-.logo span{color:#ffc94d}
-header p{margin:6px 0 0;color:#d5e4fa;font-size:13px}
-nav{background:#173d70;display:flex;justify-content:center;gap:20px;padding:13px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px;font-weight:bold}
-nav a:hover{color:#ffc94d}
-.hero{background:linear-gradient(130deg,#102b52,#1879ce);padding:55px 15px;text-align:center;color:white}
-.hero h1{font-size:36px;margin:0 0 12px}
-.hero p{color:#e2edff;line-height:1.6}
-.searchbox{max-width:720px;margin:25px auto 0;background:white;padding:7px;border-radius:12px;display:flex;gap:8px}
-.searchbox input{flex:1;min-width:0;border:0;padding:14px;font-size:15px;outline:none}
-button{border:0;border-radius:8px;padding:12px 17px;background:#1765bd;color:white;font-weight:bold;cursor:pointer}
-.searchbox button{background:#ffbd35;color:#17233b}
-.container{max-width:1120px;margin:30px auto;padding:0 16px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.stat{background:white;text-align:center;padding:20px 10px;border-radius:13px;box-shadow:0 4px 15px #e4eaf3}
-.stat strong{display:block;font-size:24px;color:#1557a5;margin-bottom:6px}
+body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{background:linear-gradient(120deg,#102c68,#1764d1);color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-size:25px;font-weight:800}.logo span{color:var(--gold)}
+nav{display:flex;gap:17px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{text-align:center;padding:48px 15px 38px;background:linear-gradient(120deg,#e8f1ff,#fff)}
+.hero h1{font-size:34px;margin:0 0 12px;color:#123c8c}
+.hero p{color:#52627b;margin:0 0 24px}
+.search{max-width:760px;margin:auto;display:flex;background:white;padding:7px;border-radius:12px;box-shadow:0 5px 25px #123c8c18;gap:7px}
+.search input{flex:1;min-width:0;border:0;padding:13px;font-size:15px;outline:none}
+button{cursor:pointer;border:0;border-radius:8px;padding:12px 17px;font-weight:bold}
+.primary{background:var(--blue2);color:white}
+.container{max-width:1150px;margin:28px auto;padding:0 15px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:25px}
+.stat{background:white;border-radius:12px;padding:18px;text-align:center;box-shadow:0 3px 14px #122b5010}
+.stat strong{display:block;font-size:25px;color:var(--blue2)}
 .stat span{font-size:13px;color:#64748b}
-.section-title{font-size:24px;margin:32px 0 17px}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}
-.filters button{background:white;color:#23456e;border:1px solid #d8e2ef}
-.filters button.active{background:#1557a5;color:white}
-.job-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.job{background:white;padding:20px;border-radius:14px;box-shadow:0 4px 15px #e1e8f1;border:1px solid #e8edf5}
-.job h3{margin:0 0 12px;color:#1557a5;font-size:20px}
-.job p{margin:8px 0;line-height:1.5;color:#475569;font-size:14px;overflow-wrap:anywhere}
-.tag{display:inline-block;background:#e8f2ff;color:#1557a5;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:12px}
-.apply,.details-link{display:inline-block;margin-top:12px;margin-right:7px;padding:11px 15px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:14px}
-.apply{background:#16834a;color:white}
-.details-link{background:#1557a5;color:white}
-.empty{text-align:center;padding:30px;background:white;border-radius:12px;color:#64748b;grid-column:1/-1}
-.info-section{background:white;padding:23px;border-radius:14px;box-shadow:0 4px 15px #e1e8f1;margin-top:17px;line-height:1.8}
-.info-section h3{color:#1557a5}
-#admin{background:white;padding:22px;border-radius:14px;margin-top:35px;box-shadow:0 4px 15px #e1e8f1}
-#admin input,#admin textarea,#admin select{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #ccd6e3;border-radius:8px;font:inherit;background:white}
-#admin h2,#admin h3{color:#173b72}
-.hidden{display:none!important}
-.note{color:#64748b;font-size:13px;line-height:1.6}
-.manage-card{border:1px solid #e1e8f1;padding:14px;border-radius:10px;margin:10px 0}
-.detail-card{background:white;padding:25px;border-radius:14px;box-shadow:0 4px 15px #e1e8f1;line-height:1.8}
-.detail-card h1{color:#1557a5;line-height:1.3}
-.back-link{display:inline-block;margin:5px 0 18px;color:#1557a5;font-weight:bold;text-decoration:none}
-footer{background:#102b52;color:white;text-align:center;padding:28px 15px;margin-top:45px}
-footer a{color:#ffcf66;text-decoration:none;margin:0 5px}
-.danger{background:#c62828}
-.secondary{background:#64748b}
-.success{color:#16834a}
+.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.section-title h2{font-size:23px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 20px}
+.filter{background:white;color:#28415f;border:1px solid #dce5f2}
+.filter.active{background:var(--blue);color:white}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.job{background:white;border:1px solid #e5eaf2;border-radius:13px;padding:19px;box-shadow:0 4px 15px #102c6810}
+.job h3{margin:0 0 8px;font-size:19px;color:#153d83}
+.company{font-weight:bold;color:#425675}
+.details{font-size:13px;color:#64748b;line-height:1.9;margin:12px 0}
+.tag{display:inline-block;background:#eaf2ff;color:#1754a4;padding:5px 9px;border-radius:20px;font-size:12px;margin:3px}
+.job-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.apply{background:#0b9a67;color:white;text-decoration:none;padding:11px 17px;border-radius:8px;font-weight:bold;font-size:14px}
+.empty{text-align:center;background:white;padding:35px;border-radius:12px;color:#64748b;grid-column:1/-1}
+#adminArea{display:none;background:white;padding:22px;border-radius:13px;margin-top:30px;box-shadow:0 4px 18px #102c6810}
+#adminArea h2{color:var(--blue)}
+input,select,textarea{font-family:Arial}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.form-grid input,.form-grid select,.form-grid textarea{width:100%;padding:12px;border:1px solid #d5dfec;border-radius:8px;font-size:14px}
+.form-grid textarea{grid-column:1/-1;min-height:100px}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+#loginArea{margin-top:25px;background:white;padding:20px;border-radius:12px}
+#loginArea input{padding:12px;border:1px solid #ccd7e5;border-radius:8px;margin:5px;max-width:220px}
+.manage-row{border-top:1px solid #e5eaf2;padding:12px 0;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+footer{background:#102c68;color:#dce8ff;text-align:center;padding:25px;margin-top:45px;font-size:13px}
+.small{font-size:12px;color:#718096}
 @media(max-width:650px){
-header{justify-content:center;text-align:center}
-nav{gap:13px}
-nav a{font-size:13px}
-.hero{padding:42px 15px}
-.hero h1{font-size:28px}
-.searchbox{display:block}
-.searchbox input{width:100%}
-.searchbox button{width:100%;margin-top:7px}
-.job-grid{grid-template-columns:1fr}
-.stats{gap:7px}
-.stat{padding:14px 5px}
-.stat strong{font-size:19px}
-.stat span{font-size:11px}
+ .hero h1{font-size:27px}.search{flex-direction:column}.search button{width:100%}
+ .stats{gap:8px}.stat{padding:13px 5px}.stat strong{font-size:21px}
+ .jobs{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}
+ .form-grid textarea{grid-column:auto}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-<div>
-<div class="logo">🇮🇳 Job Alert <span>India</span></div>
-<p>Find Your Dream Job | अपनी पसंद की नौकरी खोजें</p>
-</div>
+ <div class="logo">JOB ALERT <span>INDIA</span></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#jobsSection">Latest Jobs</a>
+  <a href="#adminArea">Admin</a>
+ </nav>
 </header>
 
-<nav id="mainNav">
-<a href="#home">Home</a>
-<a href="#jobs">Latest Jobs</a>
-<a href="#about">About Us</a>
-<a href="#contact">Contact</a>
-<a href="#privacy">Privacy Policy</a>
-<a href="#admin">Admin</a>
-</nav>
-
-<main id="homePage">
 <section class="hero" id="home">
-<h1>Find Your Next Job</h1>
-<p>Latest Private Jobs & Career Opportunities Across India</p>
-<div class="searchbox">
-<input id="searchInput" placeholder="Search job, company or location">
-<button onclick="searchJobs()">Search Jobs</button>
-</div>
+ <h1>Find Your Dream Job in India</h1>
+ <p>Government Jobs | Private Jobs | Latest Vacancies</p>
+ <div class="search">
+  <input id="searchInput" placeholder="Search job, company or location..." oninput="renderJobs()">
+  <button class="primary" onclick="renderJobs()">Search Jobs</button>
+ </div>
 </section>
 
-<div class="container">
-<div class="stats">
-<div class="stat"><strong id="totalJobs">0</strong><span>Available Jobs</span></div>
-<div class="stat"><strong>All India</strong><span>Job Locations</span></div>
-<div class="stat"><strong>Free</strong><span>Job Search</span></div>
-</div>
+<main class="container">
+ <div class="stats">
+  <div class="stat"><strong id="totalJobs">0</strong><span>Total Jobs</span></div>
+  <div class="stat"><strong id="govJobs">0</strong><span>Government Jobs</span></div>
+  <div class="stat"><strong id="privateJobs">0</strong><span>Private Jobs</span></div>
+ </div>
 
-<section id="jobs">
-<h2 class="section-title">Latest Jobs / नई नौकरियाँ</h2>
-<div class="filters">
-<button class="active" onclick="filterCategory('All',this)">All Jobs</button>
-<button onclick="filterCategory('Picker Packer',this)">Picker Packer</button>
-<button onclick="filterCategory('Warehouse',this)">Warehouse</button>
-<button onclick="filterCategory('Telecaller',this)">Telecaller</button>
-<button onclick="filterCategory('Hotel & Restaurant',this)">Hotel & Restaurant</button>
-<button onclick="filterCategory('All India Private Jobs',this)">Other Jobs</button>
-</div>
-<div id="jobList" class="job-grid">
-<div class="empty">Loading jobs...</div>
-</div>
-</section>
+ <section id="jobsSection">
+  <div class="section-title">
+   <h2>Latest Job Openings</h2>
+   <span class="small">Updated job opportunities</span>
+  </div>
+  <div class="filters">
+   <button class="filter active" onclick="setCategory('All',this)">All Jobs</button>
+   <button class="filter" onclick="setCategory('Government',this)">Government</button>
+   <button class="filter" onclick="setCategory('Private',this)">Private</button>
+  </div>
+  <div class="jobs" id="jobsList">
+   <div class="empty">Loading jobs...</div>
+  </div>
+ </section>
 
-<section id="about">
-<h2 class="section-title">About Us / हमारे बारे में</h2>
-<div class="info-section">
-<h3>Welcome to Job Alert India</h3>
-<p>Job Alert India भारत के युवाओं के लिए नौकरी की जानकारी देने वाला ऑनलाइन प्लेटफॉर्म है।</p>
-<p>हम Picker Packer, Warehouse, Telecaller, Hotel और अन्य Private Jobs की जानकारी एक जगह उपलब्ध कराने का प्रयास करते हैं।</p>
-<p>हम नौकरी देने वाली कंपनी नहीं हैं। आवेदन करने से पहले कंपनी की आधिकारिक वेबसाइट पर नौकरी की पुष्टि जरूर करें।</p>
-</div>
-</section>
+ <section id="loginArea">
+  <h3>Admin Login</h3>
+  <input id="adminEmail" type="email" placeholder="Admin email">
+  <input id="adminPassword" type="password" placeholder="Password">
+  <button class="primary" onclick="login()">Login</button>
+  <p id="loginMessage" class="small"></p>
+ </section>
 
-<section id="contact">
-<h2 class="section-title">Contact Us / संपर्क करें</h2>
-<div class="info-section">
-<h3>हमसे संपर्क</h3>
-<p>वेबसाइट में सुधार के सुझावों का स्वागत है।</p>
-<p>Contact Email: imamwahid668@gmail.com</p>
-</div>
-</section>
-
-<section id="privacy">
-<h2 class="section-title">Privacy Policy / गोपनीयता नीति</h2>
-<div class="info-section">
-<h3>1. जानकारी का उपयोग</h3>
-<p>हमारी वेबसाइट का उद्देश्य नौकरी से जुड़ी जानकारी उपलब्ध कराना है।</p>
-<h3>2. व्यक्तिगत जानकारी</h3>
-<p>सामान्य नौकरी खोजने के लिए वेबसाइट आपसे पासवर्ड या बैंक जानकारी नहीं माँगती। Admin Login केवल अधिकृत Admin के लिए है।</p>
-<h3>3. Third Party Links</h3>
-<p>वेबसाइट पर अन्य कंपनियों के Apply Links हो सकते हैं। उन वेबसाइटों के अपने नियम और Privacy Policy होते हैं।</p>
-<h3>4. Cookies और सेवाएँ</h3>
-<p>वेबसाइट Firebase जैसी सेवाओं का उपयोग नौकरी की जानकारी और Admin Login के लिए करती है। Google AdSense की मंजूरी मिलने पर विज्ञापन और संबंधित कुकीज़ का उपयोग हो सकता है।</p>
-<h3>5. नौकरी की जानकारी</h3>
-<p>आवेदन करने से पहले कंपनी की आधिकारिक वेबसाइट पर नौकरी, वेतन और पात्रता की पुष्टि जरूर करें।</p>
-<h3>6. Policy में बदलाव</h3>
-<p>हम आवश्यकता के अनुसार इस Privacy Policy को अपडेट कर सकते हैं।</p>
-</div>
-</section>
-
-<section id="admin">
-<h2>🔐 Admin Panel</h2>
-<p class="note">केवल अधिकृत Admin ही नौकरी जोड़ या बदल सकता है।</p>
-
-<div id="loginBox">
-<h3>Admin Login</h3>
-<form id="loginForm">
-<input type="email" id="email" placeholder="Admin Email" required>
-<input type="password" id="password" placeholder="Admin Password" required>
-<button type="submit">Login</button>
-</form>
-</div>
-
-<div id="adminPanel" class="hidden">
-<h3>Add / Edit Job</h3>
-<form id="jobForm">
-<input id="jobTitle" placeholder="Job Title" required>
-<input id="company" placeholder="Company Name" required>
-<input id="location" placeholder="Display Location (e.g. Patna, Bihar)" required>
-
-<select id="category">
-<option value="Picker Packer">Picker Packer</option>
-<option value="Warehouse">Warehouse</option>
-<option value="Telecaller">Telecaller</option>
-<option value="Hotel & Restaurant">Hotel & Restaurant</option>
-<option value="All India Private Jobs">All India Private Jobs</option>
-</select>
-
-<input id="salary" placeholder="Salary (optional)">
-<textarea id="description" placeholder="Complete Job Description" rows="4" required></textarea>
-
-<label>Date Posted *</label>
-<input id="datePosted" type="date" required>
-
-<label>Employment Type *</label>
-<select id="employmentType" required>
-<option value="">Select employment type</option>
-<option value="FULL_TIME">Full Time</option>
-<option value="PART_TIME">Part Time</option>
-<option value="CONTRACTOR">Contract</option>
-<option value="TEMPORARY">Temporary</option>
-<option value="INTERN">Internship</option>
-<option value="OTHER">Other</option>
-</select>
-
-<p class="note">Google Job details ke liye sahi City, State aur Country bharein.</p>
-<input id="jobCity" placeholder="City (e.g. Patna)" required>
-<input id="jobState" placeholder="State (e.g. Bihar)" required>
-<input id="jobCountry" placeholder="Country" value="India" required>
-
-<label>Application Deadline (optional)</label>
-<input id="validThrough" type="date">
-<input id="applyLink" type="url" placeholder="Apply Link (https://...)">
-
-<button type="submit" id="saveButton">Add Job</button>
-<button type="button" class="secondary" onclick="resetJobForm()">Clear</button>
-</form>
-
-<p id="adminMessage" class="note"></p>
-<h3>Manage Jobs</h3>
-<div id="manageJobs"></div>
-<button onclick="logout()">Logout</button>
-</div>
-</section>
-</div>
-</main>
-
-<main id="jobDetailPage" class="container hidden">
-<a class="back-link" href="./">← Back to all jobs</a>
-<div id="jobDetailContent" class="detail-card">Loading job details...</div>
+ <section id="adminArea">
+  <h2>Admin Dashboard</h2>
+  <p>Add and manage job vacancies here.</p>
+  <form id="jobForm">
+   <div class="form-grid">
+    <input id="jobTitle" placeholder="Job Title" required>
+    <input id="company" placeholder="Company Name" required>
+    <input id="location" placeholder="Location" required>
+    <select id="category">
+     <option value="Private">Private Job</option>
+     <option value="Government">Government Job</option>
+    </select>
+    <input id="salary" placeholder="Salary">
+    <select id="employmentType">
+     <option value="Full Time">Full Time</option>
+     <option value="Part Time">Part Time</option>
+     <option value="Contract">Contract</option>
+     <option value="Internship">Internship</option>
+    </select>
+    <input id="jobCity" placeholder="City">
+    <input id="jobState" placeholder="State">
+    <input id="jobCountry" value="India" placeholder="Country">
+    <input id="validThrough" type="date" placeholder="Last Date">
+    <input id="applyLink" type="url" placeholder="Official Apply Link">
+    <textarea id="description" placeholder="Job description, eligibility and details"></textarea>
+   </div>
+   <div class="admin-actions">
+    <button class="primary" type="submit" id="saveButton">Add Job</button>
+    <button type="button" class="filter" onclick="resetForm()">Clear Form</button>
+    <button type="button" class="filter" onclick="logout()">Logout</button>
+   </div>
+  </form>
+  <h3>Manage Jobs</h3>
+  <div id="manageJobs"></div>
+ </section>
 </main>
 
 <footer>
-<h3>🇮🇳 Job Alert India</h3>
-<p>Your Career, Our Priority</p>
-<p><a href="#about">About Us</a> | <a href="#contact">Contact Us</a> | <a href="#privacy">Privacy Policy</a></p>
-<p>Find Jobs • Build Your Career</p>
-<p>© 2026 Job Alert India | All Rights Reserved</p>
+ <strong>JOB ALERT INDIA</strong>
+ <p>Find Government and Private Job Opportunities Across India.</p>
+ <p>Always verify job details on the official recruitment website before applying.</p>
+ <p>© 2026 Job Alert India</p>
 </footer>
 
 <script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
-
 import {
-getFirestore,collection,getDocs,addDoc,updateDoc,deleteDoc,doc,serverTimestamp
+ getFirestore,collection,getDocs,addDoc,updateDoc,deleteDoc,doc,serverTimestamp
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
-
 import {
-getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut
+ getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut
 } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
 
 const firebaseConfig = {
-apiKey:"AIzaSyCFE18WVHNwsG530dlLUa1mBIm82KWCh9Q",
-authDomain:"job-alert-india-47e81.firebaseapp.com",
-databaseURL:"https://job-alert-india-47e81-default-rtdb.firebaseio.com",
-projectId:"job-alert-india-47e81",
-storageBucket:"job-alert-india-47e81.firebasestorage.app",
-messagingSenderId:"512892227647",
-appId:"1:512892227647:web:4c0bb6efe99388b29ee88a",
-measurementId:"G-7GBYRNP5KN"
+ apiKey:"AIzaSyCFE18WVHNwsG530dlLUa1mBIm82KWCh9",
+ authDomain:"job-alert-india-47e81.firebaseapp.com",
+ databaseURL:"https://job-alert-india-47e81-default-rtdb.firebaseio.com",
+ projectId:"job-alert-india-47e81",
+ storageBucket:"job-alert-india-47e81.firebasestorage.app",
+ messagingSenderId:"512892227647",
+ appId:"1:512892227647:web:4c0bb6efe99388b29ee88a",
+ measurementId:"G-7GBYRNP5KN"
 };
 
-const ADMIN_UID = "mEwDqjNFYPXVmzGQNsyJvF0s9tD3";
-const BASE_URL = "https://imamw3168-cyber.github.io/";
+const ADMIN_UID="mEwDqjNFYPXVmzGQNsyJvF0s9tD3";
+const app=initializeApp(firebaseConfig);
+const db=getFirestore(app);
+const auth=getAuth(app);
+const jobsRef=collection(db,"jobs");
 
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
-const auth = getAuth(app);
-const jobsRef = collection(db,"jobs");
+let allJobs=[];
+let activeCategory="All";
+let editingId=null;
+let isAdmin=false;
 
-let allJobs = [];
-let editingId = null;
-let isAdmin = false;
-let activeCategory = "All";
-
-const jobList = document.getElementById("jobList");
-const manageJobs = document.getElementById("manageJobs");
-const adminMessage = document.getElementById("adminMessage");
-const detailId = new URLSearchParams(location.search).get("job");
-
-function makeText(tag,text,parent){
-const el = document.createElement(tag);
-el.textContent = text || "";
-parent.appendChild(el);
-return el;
-}
-
-function safeUrl(value){
-try{
-const u = new URL(value);
-return ["https:","http:"].includes(u.protocol) ? u.href : "";
-}catch(e){return "";}
-}
-
-function jobUrl(id){
-return BASE_URL + "?job=" + encodeURIComponent(id);
-}
-
-function displayJobs(jobs){
-jobList.replaceChildren();
-
-if(!jobs.length){
-makeText("div","अभी कोई नौकरी उपलब्ध नहीं है।",jobList).className="empty";
-return;
-}
-
-jobs.forEach(job=>{
-const card = document.createElement("article");
-card.className = "job";
-
-makeText("span",job.category || "Latest Job",card).className="tag";
-makeText("h3",job.title || "Job",card);
-makeText("p","🏢 Company: "+(job.company || "-"),card);
-makeText("p","📍 Location: "+(job.location || "-"),card);
-makeText("p","💰 Salary: "+(job.salary || "Not mentioned"),card);
-
-const details = document.createElement("a");
-details.className = "details-link";
-details.href = jobUrl(job.id);
-details.textContent = "View Details →";
-card.appendChild(details);
-
-const link = safeUrl(job.applyLink);
-if(link){
-const a = document.createElement("a");
-a.href = link;
-a.target = "_blank";
-a.rel = "noopener noreferrer";
-a.className = "apply";
-a.textContent = "Apply Now →";
-card.appendChild(a);
-}
-jobList.appendChild(card);
-});
-}
-
-function showFilteredJobs(){
-const term = document.getElementById("searchInput").value.toLowerCase().trim();
-
-const filtered = allJobs.filter(j=>{
-const categoryMatch = activeCategory === "All" ||
-(j.category || "").toLowerCase() === activeCategory.toLowerCase();
-
-const searchMatch = [j.title,j.company,j.location,j.description,j.category]
-.some(v=>String(v || "").toLowerCase().includes(term));
-
-return categoryMatch && searchMatch;
-});
-displayJobs(filtered);
-}
-
-function createJobSchema(j){
-if(!j.datePosted || !j.employmentType || !j.jobCity || !j.jobState ||
-!j.jobCountry || !j.company || !j.description) return null;
-
-const schema = {
-"@context":"https://schema.org",
-"@type":"JobPosting",
-"title":j.title,
-"description":j.description.replace(/\n/g,"<br>"),
-"datePosted":j.datePosted,
-"employmentType":j.employmentType,
-"hiringOrganization":{"@type":"Organization","name":j.company},
-"jobLocation":{
-"@type":"Place",
-"address":{
-"@type":"PostalAddress",
-"addressLocality":j.jobCity,
-"addressRegion":j.jobState,
-"addressCountry":j.jobCountry
-}
-}
-};
-
-if(j.validThrough) schema.validThrough = j.validThrough + "T23:59:59+05:30";
-return schema;
-}
-
-function showJobDetail(j){
-document.getElementById("homePage").classList.add("hidden");
-document.getElementById("mainNav").classList.add("hidden");
-document.getElementById("jobDetailPage").classList.remove("hidden");
-document.title = (j.title || "Job Details") + " - Job Alert India";
-
-const c = document.getElementById("jobDetailContent");
-c.replaceChildren();
-
-makeText("span",j.category || "Latest Job",c).className="tag";
-makeText("h1",j.title || "Job Details",c);
-makeText("p","Company: "+(j.company || "Not mentioned"),c);
-makeText("p","Location: "+(j.location || "Not mentioned"),c);
-makeText("p","Salary: "+(j.salary || "Not mentioned"),c);
-
-if(j.employmentType) makeText("p","Employment: "+j.employmentType.replaceAll("_"," "),c);
-if(j.datePosted) makeText("p","Date Posted: "+j.datePosted,c);
-if(j.validThrough) makeText("p","Application Deadline: "+j.validThrough,c);
-
-makeText("h3","Job Description",c);
-makeText("p",j.description || "Please confirm details with the employer.",c);
-
-const schema = createJobSchema(j);
-if(schema){
-const old = document.getElementById("jobSchema");
-if(old) old.remove();
-const sc = document.createElement("script");
-sc.id = "jobSchema";
-sc.type = "application/ld+json";
-sc.textContent = JSON.stringify(schema);
-document.head.appendChild(sc);
-}
-
-const link = safeUrl(j.applyLink);
-if(link){
-const a = document.createElement("a");
-a.href = link;
-a.target = "_blank";
-a.rel = "noopener noreferrer";
-a.className = "apply";
-a.textContent = "Apply for this Job →";
-c.appendChild(a);
-}
-}
-
-function showMissingJob(){
-document.getElementById("homePage").classList.add("hidden");
-document.getElementById("mainNav").classList.add("hidden");
-document.getElementById("jobDetailPage").classList.remove("hidden");
-const c = document.getElementById("jobDetailContent");
-c.replaceChildren();
-makeText("h1","Job not found",c);
-makeText("p","This job may have been removed. Please return to the job list.",c);
-}
+const el=id=>document.getElementById(id);
+const safe=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 async function loadJobs(){
-if(!detailId) jobList.innerHTML='<div class="empty">Loading jobs...</div>';
-
-try{
-const snap = await getDocs(jobsRef);
-allJobs = snap.docs.map(d=>({id:d.id,...d.data()}));
-allJobs.sort((a,b)=>{
-const da = a.createdAt?.seconds || 0;
-const db = b.createdAt?.seconds || 0;
-return db-da;
-});
-
-document.getElementById("totalJobs").textContent = allJobs.length;
-
-if(detailId){
-const found = allJobs.find(j=>j.id===detailId);
-if(found) showJobDetail(found);
-else showMissingJob();
-}else{
-showFilteredJobs();
+ el("jobsList").innerHTML='<div class="empty">Loading jobs...</div>';
+ try{
+  const snapshot=await getDocs(jobsRef);
+  allJobs=snapshot.docs.map(d=>({id:d.id,...d.data()}));
+  renderJobs();
+  if(isAdmin) renderManageJobs();
+ }catch(error){
+  console.error(error);
+  el("jobsList").innerHTML='<div class="empty">Jobs load nahi ho paaye. Firebase error: '+safe(error.message)+'</div>';
+ }
 }
 
-if(isAdmin) displayManageJobs();
-
-}catch(e){
-console.error(e);
-if(detailId) showMissingJob();
-else jobList.innerHTML='<div class="empty">Jobs load nahi ho paaye. Firebase Firestore Rules check karein.</div>';
+function renderJobs(){
+ const query=el("searchInput").value.trim().toLowerCase();
+ const filtered=allJobs.filter(job=>{
+  const categoryMatch=activeCategory==="All" || String(job.category||"").toLowerCase()===activeCategory.toLowerCase();
+  const text=[job.jobTitle,job.title,job.company,job.location,job.jobCity,job.jobState,job.category,job.description].join(" ").toLowerCase();
+  return categoryMatch && text.includes(query);
+ });
+ el("totalJobs").textContent=allJobs.length;
+ el("govJobs").textContent=allJobs.filter(j=>String(j.category||"").toLowerCase()==="government").length;
+ el("privateJobs").textContent=allJobs.filter(j=>String(j.category||"").toLowerCase()==="private").length;
+ if(!filtered.length){
+  el("jobsList").innerHTML='<div class="empty">No jobs found. Please check again later.</div>';
+  return;
+ }
+ el("jobsList").innerHTML=filtered.map(job=>{
+  const title=job.jobTitle||job.title||"Job Vacancy";
+  const place=job.location||[job.jobCity,job.jobState].filter(Boolean).join(", ")||"India";
+  const apply=String(job.applyLink||"").trim();
+  const valid=job.validThrough?`Last Date: ${safe(job.validThrough)}`:"";
+  return `<article class="job">
+   <span class="tag">${safe(job.category||"Job")}</span>
+   <h3>${safe(title)}</h3>
+   <div class="company">${safe(job.company||"Company")}</div>
+   <div class="details">
+    📍 ${safe(place)}<br>
+    💰 ${safe(job.salary||"Salary as per company rules")}<br>
+    🕒 ${safe(job.employmentType||"Full Time")}<br>
+    ${valid}
+   </div>
+   <p>${safe(job.description||"Please check the official application link for complete details.")}</p>
+   <div class="job-actions">
+    ${apply && /^https?:\/\//i.test(apply)?`<a class="apply" href="${safe(apply)}" target="_blank" rel="noopener noreferrer">Apply Now ↗</a>`:'<span class="small">Official apply link not provided</span>'}
+   </div>
+  </article>`;
+ }).join("");
 }
-}
 
-window.searchJobs = showFilteredJobs;
-
-document.getElementById("searchInput").addEventListener("input",showFilteredJobs);
-
-window.filterCategory = (cat,btn)=>{
-activeCategory = cat;
-document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
-btn.classList.add("active");
-showFilteredJobs();
+window.setCategory=(category,button)=>{
+ activeCategory=category;
+ document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ renderJobs();
 };
 
-function displayManageJobs(){
-manageJobs.replaceChildren();
-
-if(!allJobs.length){
-makeText("p","Abhi koi job nahi hai.",manageJobs);
-return;
-}
-
-allJobs.forEach(job=>{
-const box = document.createElement("div");
-box.className = "manage-card";
-makeText("strong",job.title || "Job",box);
-makeText("p",(job.company || "-")+" | "+(job.location || "-"),box);
-
-const edit = document.createElement("button");
-edit.textContent = "Edit";
-edit.onclick = ()=>editJob(job.id);
-box.appendChild(edit);
-
-const del = document.createElement("button");
-del.textContent = "Delete";
-del.className = "danger";
-del.style.marginLeft = "8px";
-del.onclick = ()=>deleteJob(job.id);
-box.appendChild(del);
-
-manageJobs.appendChild(box);
-});
-}
-
-function getJobFormData(){
-const ids = [
-"jobTitle","company","location","category","salary","description",
-"datePosted","employmentType","jobCity","jobState","jobCountry",
-"validThrough","applyLink"
-];
-
-const v = Object.fromEntries(ids.map(id=>[
-id,document.getElementById(id).value.trim()
-]));
-
-return {
-title:v.jobTitle,
-company:v.company,
-location:v.location,
-category:v.category,
-salary:v.salary,
-description:v.description,
-datePosted:v.datePosted,
-employmentType:v.employmentType,
-jobCity:v.jobCity,
-jobState:v.jobState,
-jobCountry:v.jobCountry,
-validThrough:v.validThrough,
-applyLink:safeUrl(v.applyLink)
-};
-}
-
-document.getElementById("loginForm").addEventListener("submit",async e=>{
-e.preventDefault();
-const email = document.getElementById("email").value.trim();
-const password = document.getElementById("password").value;
-
-try{
-await signInWithEmailAndPassword(auth,email,password);
-adminMessage.textContent = "Login successful.";
-}catch(error){
-alert("Login failed: "+error.message);
-}
-});
-
-document.getElementById("jobForm").addEventListener("submit",async e=>{
-e.preventDefault();
-
-if(!isAdmin){
-alert("Admin login required.");
-return;
-}
-
-try{
-const data = getJobFormData();
-
-if(editingId){
-await updateDoc(doc(db,"jobs",editingId),{
-...data,
-updatedAt:serverTimestamp()
-});
-adminMessage.textContent = "Job successfully updated.";
-}else{
-await addDoc(jobsRef,{
-...data,
-createdAt:serverTimestamp()
-});
-adminMessage.textContent = "New job successfully added.";
-}
-
-resetJobForm();
-await loadJobs();
-
-}catch(error){
-console.error(error);
-adminMessage.textContent = "Error: "+error.message;
-}
-});
-
-function editJob(id){
-if(!isAdmin) return;
-const job = allJobs.find(j=>j.id===id);
-if(!job) return;
-
-editingId = id;
-
-document.getElementById("jobTitle").value = job.title || "";
-document.getElementById("company").value = job.company || "";
-document.getElementById("location").value = job.location || "";
-document.getElementById("category").value = job.category || "Picker Packer";
-document.getElementById("salary").value = job.salary || "";
-document.getElementById("description").value = job.description || "";
-document.getElementById("datePosted").value = job.datePosted || "";
-document.getElementById("employmentType").value = job.employmentType || "";
-document.getElementById("jobCity").value = job.jobCity || "";
-document.getElementById("jobState").value = job.jobState || "";
-document.getElementById("jobCountry").value = job.jobCountry || "India";
-document.getElementById("validThrough").value = job.validThrough || "";
-document.getElementById("applyLink").value = job.applyLink || "";
-document.getElementById("saveButton").textContent = "Update Job";
-document.getElementById("adminMessage").textContent = "Editing: "+(job.title || "Job");
-document.getElementById("jobForm").scrollIntoView({behavior:"smooth"});
-}
-
-window.resetJobForm = ()=>{
-document.getElementById("jobForm").reset();
-editingId = null;
-document.getElementById("saveButton").textContent = "Add Job";
-adminMessage.textContent = "";
+window.login=async()=>{
+ el("loginMessage").textContent="Logging in...";
+ try{
+  await signInWithEmailAndPassword(auth,el("adminEmail").value.trim(),el("adminPassword").value);
+  el("loginMessage").textContent="Login successful.";
+ }catch(error){
+  el("loginMessage").textContent="Login failed: "+error.message;
+ }
 };
 
-async function deleteJob(id){
-if(!isAdmin) return;
-if(!confirm("Kya aap is job ko delete karna chahte hain?")) return;
-
-try{
-await deleteDoc(doc(db,"jobs",id));
-adminMessage.textContent = "Job deleted.";
-await loadJobs();
-}catch(error){
-alert("Delete error: "+error.message);
-}
-}
-
-window.logout = async ()=>{
-try{
-await signOut(auth);
-}catch(error){
-alert(error.message);
-}
+window.logout=async()=>{
+ await signOut(auth);
 };
 
-onAuthStateChanged(auth,async user=>{
-isAdmin = !!user && user.uid === ADMIN_UID;
-
-document.getElementById("loginBox").classList.toggle("hidden",isAdmin);
-document.getElementById("adminPanel").classList.toggle("hidden",!isAdmin);
-
-if(user && !isAdmin){
-console.warn("Signed in user does not match configured Admin UID.");
-adminMessage.textContent = "This account does not have Admin access.";
-}
-
-if(isAdmin) displayManageJobs();
+onAuthStateChanged(auth,user=>{
+ isAdmin=!!user && user.uid===ADMIN_UID;
+ el("adminArea").style.display=isAdmin?"block":"none";
+ el("loginArea").style.display=isAdmin?"none":"block";
+ if(user && !isAdmin) el("loginMessage").textContent="This account is not authorized as admin.";
+ if(isAdmin) renderManageJobs();
 });
 
+function getFormData(){
+ return {
+  jobTitle:el("jobTitle").value.trim(),
+  company:el("company").value.trim(),
+  location:el("location").value.trim(),
+  category:el("category").value,
+  salary:el("salary").value.trim(),
+  description:el("description").value.trim(),
+  employmentType:el("employmentType").value,
+  jobCity:el("jobCity").value.trim(),
+  jobState:el("jobState").value.trim(),
+  jobCountry:el("jobCountry").value.trim(),
+  validThrough:el("validThrough").value,
+  applyLink:el("applyLink").value.trim()
+ };
+}
+
+el("jobForm").addEventListener("submit",async event=>{
+ event.preventDefault();
+ if(!isAdmin){alert("Admin login required.");return;}
+ const data=getFormData();
+ try{
+  if(editingId){
+   await updateDoc(doc(db,"jobs",editingId),data);
+   alert("Job updated successfully.");
+  }else{
+   await addDoc(jobsRef,{...data,createdAt:serverTimestamp()});
+   alert("Job added successfully.");
+  }
+  resetForm();
+  await loadJobs();
+ }catch(error){
+  alert("Save failed: "+error.message);
+ }
+});
+
+window.resetForm=()=>{
+ el("jobForm").reset();
+ el("jobCountry").value="India";
+ editingId=null;
+ el("saveButton").textContent="Add Job";
+};
+
+window.editJob=id=>{
+ const job=allJobs.find(j=>j.id===id);
+ if(!job)return;
+ editingId=id;
+ ["jobTitle","company","location","category","salary","description","employmentType","jobCity","jobState","jobCountry","validThrough","applyLink"].forEach(key=>{
+  el(key).value=job[key]||"";
+ });
+ el("saveButton").textContent="Update Job";
+ el("adminArea").scrollIntoView({behavior:"smooth"});
+};
+
+window.deleteJob=async id=>{
+ if(!isAdmin)return;
+ if(!confirm("Are you sure you want to delete this job?"))return;
+ try{
+  await deleteDoc(doc(db,"jobs",id));
+  await loadJobs();
+ }catch(error){alert("Delete failed: "+error.message);}
+};
+
+function renderManageJobs(){
+ if(!isAdmin)return;
+ if(!allJobs.length){el("manageJobs").innerHTML="<p>No jobs available.</p>";return;}
+ el("manageJobs").innerHTML=allJobs.map(job=>`
+  <div class="manage-row">
+   <strong>${safe(job.jobTitle||job.title||"Job")}</strong>
+   <div>
+    <button class="filter" onclick="editJob('${safe(job.id)}')">Edit</button>
+    <button style="background:#ffe8e8;color:#b42318" onclick="deleteJob('${safe(job.id)}')">Delete</button>
+   </div>
+  </div>`).join("");
+}
+
+window.renderJobs=renderJobs;
 loadJobs();
 </script>
 </body>
